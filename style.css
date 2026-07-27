@@ -1,0 +1,2809 @@
+/* ==========================================================
+   JOYEUX ANNIVERSAIRE MYRA ❤️
+   Créé avec ❤️ par Zodiac
+========================================================== */
+
+/* ==========================
+   RESET
+========================== */
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:"Poppins",sans-serif;
+
+    overflow-x:hidden;
+
+    background:
+    linear-gradient(
+        180deg,
+        #090015,
+        #140028,
+        #24003d,
+        #3d005f
+    );
+
+    color:white;
+
+    min-height:100vh;
+
+    position:relative;
+
+}
+
+/* ==========================
+   BARRE DE DÉFILEMENT
+========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#170022;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:hotpink;
+
+    border-radius:30px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#ff4da6;
+
+}
+
+/* ==========================
+   CANVAS FEUX D'ARTIFICE
+========================== */
+
+#fireworks{
+
+    position:fixed;
+
+    inset:0;
+
+    width:100%;
+
+    height:100%;
+
+    pointer-events:none;
+
+    z-index:1;
+
+}
+
+/* ==========================
+   ÉTOILES
+========================== */
+
+#stars{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    z-index:-6;
+
+}
+
+#stars::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:
+
+        radial-gradient(white 1px,transparent 1px);
+
+    background-size:55px 55px;
+
+    opacity:.45;
+
+}
+
+/* ==========================
+   AURORE
+========================== */
+
+#aurora{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-5;
+
+    pointer-events:none;
+
+    background:
+
+    radial-gradient(circle at 20% 20%,rgba(255,20,147,.35),transparent 45%),
+
+    radial-gradient(circle at 80% 30%,rgba(180,90,255,.30),transparent 45%),
+
+    radial-gradient(circle at 50% 90%,rgba(255,255,255,.15),transparent 50%);
+
+    filter:blur(70px);
+
+    animation:auroraMove 18s ease-in-out infinite alternate;
+
+}
+
+@keyframes auroraMove{
+
+    from{
+
+        transform:scale(1);
+
+    }
+
+    to{
+
+        transform:scale(1.18) rotate(6deg);
+
+    }
+
+}/* ==========================================================
+   SECTIONS PRINCIPALES
+========================================================== */
+
+section{
+
+    min-height:100vh;
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px 20px;
+
+    position:relative;
+
+    z-index:5;
+
+}
+
+
+/* ==========================
+   EFFET VERRE
+========================== */
+
+.glass{
+
+    width:min(900px,95%);
+
+    padding:45px;
+
+    border-radius:35px;
+
+    background:
+
+    rgba(255,255,255,.08);
+
+    backdrop-filter:
+
+    blur(20px);
+
+    -webkit-backdrop-filter:
+
+    blur(20px);
+
+    border:
+
+    1px solid rgba(255,255,255,.2);
+
+    box-shadow:
+
+    0 0 40px rgba(255,105,180,.25);
+
+    text-align:center;
+
+    animation:
+
+    glassAppear 1.2s ease;
+
+}
+
+
+@keyframes glassAppear{
+
+    from{
+
+        opacity:0;
+
+        transform:
+
+        translateY(40px)
+
+        scale(.95);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:
+
+        translateY(0)
+
+        scale(1);
+
+    }
+
+}
+
+
+/* ==========================
+   TEXTES
+========================== */
+
+h1{
+
+    font-family:"Dancing Script",cursive;
+
+    font-size:clamp(45px,7vw,90px);
+
+    text-shadow:
+
+    0 0 15px hotpink,
+
+    0 0 35px violet;
+
+    margin-bottom:25px;
+
+}
+
+
+h1 span{
+
+    display:block;
+
+    color:#ff9bd8;
+
+}
+
+
+h2{
+
+    font-size:clamp(28px,4vw,45px);
+
+    margin-bottom:25px;
+
+}
+
+
+p{
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    opacity:.95;
+
+}
+
+
+/* ==========================
+   BOUTONS
+========================== */
+
+button{
+
+    margin-top:30px;
+
+    padding:16px 35px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    color:white;
+
+    background:
+
+    linear-gradient(
+
+        45deg,
+
+        #ff1493,
+
+        #a855f7
+
+    );
+
+    box-shadow:
+
+    0 0 20px rgba(255,20,147,.7);
+
+    transition:.35s ease;
+
+}
+
+
+button:hover{
+
+    transform:
+
+    translateY(-5px)
+
+    scale(1.05);
+
+    box-shadow:
+
+    0 0 35px hotpink,
+
+    0 0 60px violet;
+
+}
+
+
+button:active{
+
+    transform:scale(.95);
+
+}
+
+
+/* ==========================
+   SECTIONS CACHÉES
+========================== */
+
+.hidden{
+
+    display:none!important;
+
+}
+
+
+/* ==========================
+   FONDU
+========================== */
+
+.fadeIn{
+
+    animation:
+
+    fadeIn 1s ease;
+
+}
+
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+    }
+
+  }/* ==========================================================
+   LETTRE D'AMOUR 💌
+========================================================== */
+
+.letterContainer{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+
+.envelope{
+
+    width:180px;
+
+    height:130px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:80px;
+
+    cursor:pointer;
+
+    animation:
+
+    envelopeFloat 3s ease-in-out infinite;
+
+    filter:
+
+    drop-shadow(0 0 25px hotpink);
+
+}
+
+
+@keyframes envelopeFloat{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-15px);
+
+    }
+
+}
+
+
+/* ==========================
+   FEUILLE DE LETTRE
+========================== */
+
+.letter{
+
+    margin-top:35px;
+
+    padding:45px;
+
+    max-width:700px;
+
+    background:
+
+    linear-gradient(
+
+        145deg,
+
+        rgba(255,255,255,.95),
+
+        rgba(255,220,240,.9)
+
+    );
+
+    color:#4b0033;
+
+    border-radius:25px;
+
+    box-shadow:
+
+    0 0 40px rgba(255,105,180,.5);
+
+    text-align:left;
+
+}
+
+
+.letter h2{
+
+    text-align:center;
+
+    color:#d1006c;
+
+    font-family:"Dancing Script",cursive;
+
+}
+
+
+.letter p{
+
+    margin:20px 0;
+
+    font-size:17px;
+
+    line-height:1.9;
+
+}
+
+
+.letter h3{
+
+    margin-top:35px;
+
+    text-align:right;
+
+    font-family:"Dancing Script",cursive;
+
+    font-size:30px;
+
+}
+
+
+/* ==========================
+   ANIMATION OUVERTURE
+========================== */
+
+.zoomIn{
+
+    animation:
+
+    zoomIn 1.2s ease;
+
+}
+
+
+@keyframes zoomIn{
+
+    from{
+
+        opacity:0;
+
+        transform:
+
+        scale(.5)
+
+        rotate(-10deg);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:
+
+        scale(1)
+
+        rotate(0);
+
+    }
+
+}
+
+
+/* ==========================================================
+   CADEAU 🎁
+========================================================== */
+
+#giftBox{
+
+    font-size:130px;
+
+    cursor:pointer;
+
+    display:inline-block;
+
+    margin:40px;
+
+    filter:
+
+    drop-shadow(0 0 30px hotpink);
+
+    animation:
+
+    giftBounce 2s infinite;
+
+}
+
+
+@keyframes giftBounce{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+
+    50%{
+
+        transform:translateY(-20px);
+
+    }
+
+}
+
+
+#giftBox:hover{
+
+    transform:
+
+    scale(1.2)
+
+    rotate(10deg);
+
+}
+
+
+/* ==========================
+   CONTENU CADEAU
+========================== */
+
+#giftContent{
+
+    padding:30px;
+
+    border-radius:25px;
+
+    background:
+
+    rgba(255,255,255,.1);
+
+    box-shadow:
+
+    0 0 30px pink;
+
+}
+
+
+#giftContent h2{
+
+    color:#ff9bd8;
+
+}/* ==========================================================
+   JAUGE D'AMOUR ❤️
+========================================================== */
+
+.emojiContainer{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin:25px;
+
+}
+
+
+#loveEmoji{
+
+    font-size:90px;
+
+    filter:
+
+    drop-shadow(0 0 25px hotpink);
+
+    animation:
+
+    emojiPulse 1.5s infinite;
+
+}
+
+
+@keyframes emojiPulse{
+
+    0%,100%{
+
+        transform:scale(1);
+
+    }
+
+
+    50%{
+
+        transform:scale(1.15);
+
+    }
+
+}
+
+
+/* ==========================
+   POURCENTAGE
+========================== */
+
+#loveValue{
+
+    font-size:55px;
+
+    color:#ff9bd8;
+
+    text-shadow:
+
+    0 0 20px hotpink;
+
+}
+
+
+/* ==========================
+   SLIDER
+========================== */
+
+#loveSlider{
+
+    width:85%;
+
+    height:15px;
+
+    margin:35px 0;
+
+    cursor:pointer;
+
+    appearance:none;
+
+    background:
+
+    linear-gradient(
+
+        90deg,
+
+        #ff1493,
+
+        #a855f7
+
+    );
+
+    border-radius:30px;
+
+}
+
+
+#loveSlider::-webkit-slider-thumb{
+
+    appearance:none;
+
+    width:35px;
+
+    height:35px;
+
+    border-radius:50%;
+
+    background:white;
+
+    border:4px solid hotpink;
+
+    box-shadow:
+
+    0 0 20px hotpink;
+
+}
+
+
+/* ==========================
+   BARRE D'AMOUR
+========================== */
+
+.loveBar{
+
+    width:90%;
+
+    height:25px;
+
+    margin:20px auto;
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+    background:
+
+    rgba(255,255,255,.15);
+
+    border:
+
+    1px solid rgba(255,255,255,.3);
+
+}
+
+
+#loveProgress{
+
+    width:5%;
+
+    height:100%;
+
+    border-radius:50px;
+
+    background:
+
+    linear-gradient(
+
+        90deg,
+
+        hotpink,
+
+        violet,
+
+        white
+
+    );
+
+    box-shadow:
+
+    0 0 25px hotpink;
+
+    transition:
+
+    width .4s ease;
+
+}
+
+
+/* ==========================
+   DESCRIPTION
+========================== */
+
+#loveDescription{
+
+    margin:25px;
+
+    font-size:22px;
+
+    color:#ffd6ef;
+
+}
+
+
+/* ==========================
+   NIVEAUX
+========================== */
+
+.loveLevels{
+
+    display:flex;
+
+    justify-content:space-around;
+
+    margin-top:20px;
+
+    color:#ffc6e8;
+
+    font-weight:bold;
+
+}
+
+
+/* ==========================
+   RÉSULTAT AMOUR
+========================== */
+
+#resultSection h1{
+
+    color:#ffb6e6;
+
+    animation:
+
+    resultGlow 2s infinite alternate;
+
+}
+
+
+@keyframes resultGlow{
+
+    from{
+
+        text-shadow:
+
+        0 0 15px hotpink;
+
+    }
+
+
+    to{
+
+        text-shadow:
+
+        0 0 45px violet;
+
+    }
+
+}
+
+
+/* ==========================
+   CŒUR FINAL
+========================== */
+
+.finalHeart{
+
+    font-size:120px;
+
+    margin:30px;
+
+    animation:
+
+    heartBeat 1s infinite;
+
+}
+
+
+@keyframes heartBeat{
+
+    0%,100%{
+
+        transform:scale(1);
+
+    }
+
+
+    50%{
+
+        transform:scale(1.25);
+
+    }
+
+}/* ==========================================================
+   CŒURS FLOTTANTS ❤️
+========================================================== */
+
+#heartContainer,
+#floatingHearts{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:4;
+
+}
+
+
+.heart{
+
+    position:absolute;
+
+    bottom:-50px;
+
+    animation:
+
+    heartFall linear forwards;
+
+    filter:
+
+    drop-shadow(0 0 15px hotpink);
+
+}
+
+
+@keyframes heartFall{
+
+    0%{
+
+        transform:
+
+        translateY(0)
+
+        rotate(0deg)
+
+        scale(.5);
+
+        opacity:0;
+
+    }
+
+
+    20%{
+
+        opacity:1;
+
+    }
+
+
+    100%{
+
+        transform:
+
+        translateY(-120vh)
+
+        rotate(720deg)
+
+        scale(1.5);
+
+        opacity:0;
+
+    }
+
+}
+
+
+/* ==========================================================
+   DAHLIAS 🌸
+========================================================== */
+
+#flowerContainer,
+#floatingFlowers{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:3;
+
+}
+
+
+.flower,
+.petal{
+
+    position:absolute;
+
+    bottom:-80px;
+
+    animation:
+
+    flowerFloat linear forwards;
+
+    filter:
+
+    drop-shadow(0 0 15px #ff8ed8);
+
+}
+
+
+@keyframes flowerFloat{
+
+    0%{
+
+        transform:
+
+        translateY(0)
+
+        rotate(0deg);
+
+        opacity:0;
+
+    }
+
+
+    20%{
+
+        opacity:1;
+
+    }
+
+
+    100%{
+
+        transform:
+
+        translateY(-120vh)
+
+        rotate(540deg);
+
+        opacity:0;
+
+    }
+
+}
+
+
+/* ==========================================================
+   PARTICULES ✨
+========================================================== */
+
+#particleContainer,
+#magicParticles,
+#floatingLights{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    z-index:6;
+
+}
+
+
+.spark{
+
+    position:absolute;
+
+    width:8px;
+
+    height:8px;
+
+    border-radius:50%;
+
+    background:white;
+
+    box-shadow:
+
+    0 0 20px white,
+
+    0 0 40px hotpink;
+
+    animation:
+
+    sparkMove 5s linear forwards;
+
+}
+
+
+@keyframes sparkMove{
+
+    0%{
+
+        transform:
+
+        translateY(0)
+
+        scale(0);
+
+        opacity:0;
+
+    }
+
+
+    30%{
+
+        opacity:1;
+
+    }
+
+
+    100%{
+
+        transform:
+
+        translateY(-500px)
+
+        scale(1.5);
+
+        opacity:0;
+
+    }
+
+}
+
+
+/* ==========================================================
+   CONFETTIS 🎉
+========================================================== */
+
+#confetti{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    z-index:7;
+
+}
+
+
+.confetti{
+
+    position:absolute;
+
+    top:-20px;
+
+    width:12px;
+
+    height:20px;
+
+    animation:
+
+    confettiFall linear forwards;
+
+}
+
+
+@keyframes confettiFall{
+
+    from{
+
+        transform:
+
+        translateY(0)
+
+        rotate(0deg);
+
+    }
+
+
+    to{
+
+        transform:
+
+        translateY(110vh)
+
+        rotate(720deg);
+
+    }
+
+}
+
+
+/* ==========================================================
+   BULLES MAGIQUES
+========================================================== */
+
+.bubble{
+
+    position:fixed;
+
+    bottom:-100px;
+
+    border-radius:50%;
+
+    border:
+
+    2px solid rgba(255,255,255,.4);
+
+    background:
+
+    rgba(255,255,255,.08);
+
+    animation:
+
+    bubbleUp 10s linear forwards;
+
+    pointer-events:none;
+
+}
+
+
+@keyframes bubbleUp{
+
+    0%{
+
+        transform:
+
+        translateY(0)
+
+        scale(.5);
+
+        opacity:0;
+
+    }
+
+
+    20%{
+
+        opacity:1;
+
+    }
+
+
+    100%{
+
+        transform:
+
+        translateY(-120vh)
+
+        scale(1.5);
+
+        opacity:0;
+
+    }
+
+}/* ==========================================================
+   LETTRE FINALE 💌
+========================================================== */
+
+.finalLetter{
+
+    max-width:900px;
+
+}
+
+
+.finalLetter h2{
+
+    color:#ffb6e6;
+
+    text-shadow:
+
+    0 0 20px hotpink;
+
+}
+
+
+/* ==========================
+   TEXTE QUI S'ÉCRIT
+========================== */
+
+.typingLetter{
+
+    text-align:left;
+
+    margin-top:35px;
+
+}
+
+
+.typingLetter p{
+
+    margin-bottom:25px;
+
+    font-size:19px;
+
+    color:#ffe5f5;
+
+    opacity:.95;
+
+}
+
+
+/* ==========================
+   SIGNATURE
+========================== */
+
+.signatureBlock{
+
+    margin-top:50px;
+
+    text-align:right;
+
+}
+
+
+.signatureBlock h2{
+
+    font-family:"Dancing Script",cursive;
+
+    font-size:35px;
+
+}
+
+
+.signatureBlock h1{
+
+    font-size:55px;
+
+    color:#ff8fd3;
+
+}
+
+
+/* ==========================================================
+   GALERIE SOUVENIRS 📸
+========================================================== */
+
+.gallery{
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:30px;
+
+    margin-top:40px;
+
+}
+
+
+.memoryCard{
+
+    padding:25px;
+
+    border-radius:25px;
+
+    background:
+
+    rgba(255,255,255,.08);
+
+    border:
+
+    1px solid rgba(255,255,255,.2);
+
+    transition:.4s ease;
+
+}
+
+
+.memoryCard:hover{
+
+    transform:
+
+    translateY(-10px)
+
+    scale(1.03);
+
+    box-shadow:
+
+    0 0 35px hotpink;
+
+}
+
+
+.photoPlaceholder{
+
+    height:180px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:70px;
+
+    border-radius:20px;
+
+    background:
+
+    rgba(255,255,255,.12);
+
+    margin-bottom:20px;
+
+}
+
+
+/* ==========================================================
+   NOMS MYRA ❤️ ZODIAC
+========================================================== */
+
+#namesAnimation{
+
+    margin:40px 0;
+
+    font-family:"Dancing Script",cursive;
+
+    font-size:
+
+    clamp(50px,8vw,100px);
+
+    color:#ffb6e6;
+
+    text-shadow:
+
+    0 0 25px hotpink,
+
+    0 0 50px violet;
+
+    animation:
+
+    nameGlow 2s infinite alternate;
+
+}
+
+
+@keyframes nameGlow{
+
+    from{
+
+        transform:scale(1);
+
+    }
+
+
+    to{
+
+        transform:scale(1.08);
+
+    }
+
+}
+
+
+.bigHeart{
+
+    font-size:120px;
+
+    animation:
+
+    bigHeartBeat 1.3s infinite;
+
+}
+
+
+@keyframes bigHeartBeat{
+
+    0%,100%{
+
+        transform:scale(1);
+
+    }
+
+
+    50%{
+
+        transform:scale(1.2);
+
+    }
+
+}
+
+
+/* ==========================================================
+   GRAND ÉCRAN FINAL ✨
+========================================================== */
+
+.finalGlass{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+
+.finalGlass::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:-50%;
+
+    background:
+
+    conic-gradient(
+
+        transparent,
+
+        hotpink,
+
+        transparent,
+
+        violet,
+
+        transparent
+
+    );
+
+    animation:
+
+    rotateGlow 8s linear infinite;
+
+    z-index:-1;
+
+}
+
+
+@keyframes rotateGlow{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+
+.finalMessage{
+
+    font-size:22px;
+
+    margin:25px 0;
+
+    color:#ffe5f5;
+
+}
+
+
+.signature{
+
+    font-family:"Dancing Script",cursive;
+
+    color:#ff9bd8;
+
+    font-size:55px;
+
+}/* ==========================================================
+   CONTRÔLES MUSIQUE 🎵
+========================================================== */
+
+.musicControls{
+
+    position:fixed;
+
+    bottom:25px;
+
+    right:25px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:15px 20px;
+
+    border-radius:50px;
+
+    background:
+
+    rgba(255,255,255,.12);
+
+    backdrop-filter:blur(15px);
+
+    border:
+
+    1px solid rgba(255,255,255,.2);
+
+    z-index:100;
+
+    box-shadow:
+
+    0 0 25px rgba(255,105,180,.4);
+
+}
+
+
+.musicControls button{
+
+    margin:0;
+
+    padding:12px 22px;
+
+    font-size:15px;
+
+}
+
+
+#volumeSlider{
+
+    width:120px;
+
+    cursor:pointer;
+
+}
+
+
+/* ==========================================================
+   LOADER ✨
+========================================================== */
+
+#loader{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:
+
+    linear-gradient(
+
+        135deg,
+
+        #090015,
+
+        #30004d
+
+    );
+
+    z-index:9999;
+
+    transition:1s;
+
+}
+
+
+.loaderHeart{
+
+    font-size:100px;
+
+    animation:
+
+    loaderBeat 1s infinite;
+
+    filter:
+
+    drop-shadow(0 0 30px hotpink);
+
+}
+
+
+@keyframes loaderBeat{
+
+    0%,100%{
+
+        transform:scale(1);
+
+    }
+
+
+    50%{
+
+        transform:scale(1.3);
+
+    }
+
+}
+
+
+#loader p{
+
+    margin-top:25px;
+
+    font-size:20px;
+
+    color:#ffd6ef;
+
+}
+
+
+/* ==========================================================
+   ÉTOILES FILANTES 🌠
+========================================================== */
+
+.shootingStar{
+
+    position:fixed;
+
+    width:180px;
+
+    height:3px;
+
+    background:
+
+    linear-gradient(
+
+        90deg,
+
+        white,
+
+        transparent
+
+    );
+
+    transform:
+
+    rotate(-35deg);
+
+    pointer-events:none;
+
+    z-index:20;
+
+    animation:
+
+    shooting 2s linear forwards;
+
+}
+
+
+@keyframes shooting{
+
+    from{
+
+        opacity:1;
+
+        transform:
+
+        translate(0,0)
+
+        rotate(-35deg);
+
+    }
+
+
+    to{
+
+        opacity:0;
+
+        transform:
+
+        translate(600px,350px)
+
+        rotate(-35deg);
+
+    }
+
+}
+
+
+/* ==========================================================
+   CURSEUR LUMINEUX 💖
+========================================================== */
+
+#loveCursor{
+
+    position:fixed;
+
+    width:25px;
+
+    height:25px;
+
+    border-radius:50%;
+
+    background:
+
+    rgba(255,105,180,.7);
+
+    box-shadow:
+
+    0 0 25px hotpink,
+
+    0 0 50px violet;
+
+    pointer-events:none;
+
+    z-index:9998;
+
+    transform:translate(-50%,-50%);
+
+}
+
+
+/* ==========================================================
+   TRANSITION ENTRE PAGES
+========================================================== */
+
+#transitionOverlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+
+    linear-gradient(
+
+        135deg,
+
+        #ff1493,
+
+        #8b5cf6
+
+    );
+
+    opacity:0;
+
+    pointer-events:none;
+
+    z-index:9000;
+
+}
+
+
+.transitionActive{
+
+    animation:
+
+    transitionFlash .8s ease;
+
+}
+
+
+@keyframes transitionFlash{
+
+    0%{
+
+        opacity:0;
+
+    }
+
+
+    50%{
+
+        opacity:.8;
+
+    }
+
+
+    100%{
+
+        opacity:0;
+
+    }
+
+}
+
+
+/* ==========================================================
+   RAYONS DE LUMIÈRE
+========================================================== */
+
+#lightRays{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:2;
+
+}
+
+
+#lightRays::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:500px;
+
+    height:500px;
+
+    top:-150px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    background:
+
+    radial-gradient(
+
+        circle,
+
+        rgba(255,255,255,.25),
+
+        transparent 70%
+
+    );
+
+    animation:
+
+    lightPulse 5s infinite alternate;
+
+}
+
+
+@keyframes lightPulse{
+
+    from{
+
+        opacity:.3;
+
+        transform:
+
+        translateX(-50%)
+
+        scale(1);
+
+    }
+
+
+    to{
+
+        opacity:.8;
+
+        transform:
+
+        translateX(-50%)
+
+        scale(1.4);
+
+    }
+
+}/* ==========================================================
+   BOUTONS SPÉCIAUX 🎆
+========================================================== */
+
+#fireworksButton{
+
+    background:
+
+    linear-gradient(
+
+        45deg,
+
+        #ff1493,
+
+        #ffd700,
+
+        #a855f7
+
+    );
+
+    background-size:300%;
+
+    animation:
+
+    buttonRainbow 4s linear infinite;
+
+}
+
+
+@keyframes buttonRainbow{
+
+    0%{
+
+        background-position:0%;
+
+    }
+
+    50%{
+
+        background-position:100%;
+
+    }
+
+    100%{
+
+        background-position:0%;
+
+    }
+
+}
+
+
+/* ==========================================================
+   BOUTON REJOUER 🔄
+========================================================== */
+
+#replayButton{
+
+    margin-top:40px;
+
+    animation:
+
+    replayGlow 2s infinite alternate;
+
+}
+
+
+@keyframes replayGlow{
+
+    from{
+
+        box-shadow:
+
+        0 0 20px hotpink;
+
+    }
+
+
+    to{
+
+        box-shadow:
+
+        0 0 50px violet;
+
+    }
+
+}
+
+
+/* ==========================================================
+   CITATIONS 🌸
+========================================================== */
+
+#romanticQuote{
+
+    font-family:
+
+    "Dancing Script",
+    cursive;
+
+    font-size:
+
+    clamp(30px,5vw,55px);
+
+    color:#ffd6ef;
+
+    margin:40px 0;
+
+    text-shadow:
+
+    0 0 20px hotpink;
+
+    animation:
+
+    quoteFloat 4s ease-in-out infinite;
+
+}
+
+
+@keyframes quoteFloat{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+
+    50%{
+
+        transform:translateY(-15px);
+
+    }
+
+}
+
+
+/* ==========================================================
+   FIN DE PAGE ❤️
+========================================================== */
+
+.endingCard{
+
+    overflow:hidden;
+
+}
+
+
+.endingIcon{
+
+    font-size:80px;
+
+    animation:
+
+    endingPulse 1.5s infinite;
+
+}
+
+
+@keyframes endingPulse{
+
+    0%,100%{
+
+        transform:scale(1);
+
+    }
+
+
+    50%{
+
+        transform:scale(1.2);
+
+    }
+
+}
+
+
+.endingText{
+
+    max-width:700px;
+
+    margin:25px auto;
+
+}
+
+
+.loveSignature{
+
+    margin-top:40px;
+
+    font-family:
+
+    "Dancing Script",
+    cursive;
+
+    font-size:
+
+    clamp(45px,8vw,80px);
+
+    color:#ff9bd8;
+
+    text-shadow:
+
+    0 0 30px hotpink,
+
+    0 0 60px violet;
+
+}
+
+
+/* ==========================================================
+   ÉTINCELLES ✨
+========================================================== */
+
+#sparkles{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    z-index:8;
+
+}
+
+
+.sparkle{
+
+    position:absolute;
+
+    width:5px;
+
+    height:5px;
+
+    border-radius:50%;
+
+    background:white;
+
+    box-shadow:
+
+    0 0 15px white;
+
+    animation:
+
+    sparkleAnimation 3s infinite;
+
+}
+
+
+@keyframes sparkleAnimation{
+
+    0%{
+
+        opacity:0;
+
+        transform:scale(0);
+
+    }
+
+
+    50%{
+
+        opacity:1;
+
+        transform:scale(2);
+
+    }
+
+
+    100%{
+
+        opacity:0;
+
+        transform:scale(0);
+
+    }
+
+}
+
+
+/* ==========================================================
+   FOOTER
+========================================================== */
+
+#footer{
+
+    padding:40px;
+
+    text-align:center;
+
+    position:relative;
+
+    z-index:10;
+
+    color:#ffd6ef;
+
+}
+
+
+#footer p{
+
+    margin:10px;
+
+    font-family:
+
+    "Dancing Script",
+    cursive;
+
+    font-size:25px;
+
+}/* ==========================================================
+   RESPONSIVE MOBILE 📱
+========================================================== */
+
+@media(max-width:768px){
+
+
+    section{
+
+        padding:25px 15px;
+
+    }
+
+
+    .glass{
+
+        padding:25px;
+
+        border-radius:25px;
+
+    }
+
+
+    h1{
+
+        font-size:45px;
+
+    }
+
+
+    h2{
+
+        font-size:30px;
+
+    }
+
+
+    p{
+
+        font-size:16px;
+
+    }
+
+
+    button{
+
+        width:90%;
+
+        font-size:16px;
+
+        padding:14px 20px;
+
+    }
+
+
+    /* Lettre */
+
+    .letter{
+
+        padding:25px;
+
+    }
+
+
+    .letter p{
+
+        font-size:15px;
+
+    }
+
+
+    .letter h3{
+
+        font-size:25px;
+
+    }
+
+
+    /* Cadeau */
+
+    #giftBox{
+
+        font-size:90px;
+
+    }
+
+
+    /* Emoji amour */
+
+    #loveEmoji{
+
+        font-size:65px;
+
+    }
+
+
+    #loveValue{
+
+        font-size:40px;
+
+    }
+
+
+    .loveLevels{
+
+        font-size:12px;
+
+    }
+
+
+    /* Galerie */
+
+    .gallery{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    /* Musique */
+
+    .musicControls{
+
+        bottom:15px;
+
+        right:50%;
+
+        transform:translateX(50%);
+
+        width:90%;
+
+        justify-content:center;
+
+    }
+
+
+}
+
+
+/* ==========================================================
+   TABLETTE
+========================================================== */
+
+@media(min-width:769px) and (max-width:1200px){
+
+
+    .glass{
+
+        width:90%;
+
+    }
+
+
+    h1{
+
+        font-size:70px;
+
+    }
+
+
+}
+
+
+/* ==========================================================
+   ANIMATIONS D'APPARITION
+========================================================== */
+
+.appear{
+
+    animation:
+
+    appearSmooth 1.5s ease forwards;
+
+}
+
+
+@keyframes appearSmooth{
+
+
+    from{
+
+        opacity:0;
+
+        transform:
+
+        translateY(50px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:
+
+        translateY(0);
+
+    }
+
+}
+
+
+/* ==========================================================
+   EFFET NÉON TEXTE
+========================================================== */
+
+.neonText{
+
+    animation:
+
+    neonPulse 2s infinite alternate;
+
+}
+
+
+@keyframes neonPulse{
+
+
+    from{
+
+        text-shadow:
+
+        0 0 10px hotpink;
+
+    }
+
+
+    to{
+
+        text-shadow:
+
+        0 0 50px violet,
+
+        0 0 80px hotpink;
+
+    }
+
+}
+
+
+/* ==========================================================
+   OPTIMISATION FLUIDITÉ
+========================================================== */
+
+.glass,
+button,
+.memoryCard,
+#giftBox,
+#loveEmoji{
+
+    will-change:transform,opacity;
+
+}
+
+
+/* Réduction des animations si nécessaire */
+
+@media(prefers-reduced-motion:reduce){
+
+
+    *{
+
+        animation-duration:.01ms!important;
+
+        animation-iteration-count:1!important;
+
+        transition-duration:.01ms!important;
+
+    }
+
+}/* ==========================================================
+   FINITIONS PREMIUM ✨
+========================================================== */
+
+
+/* ==========================
+   BORDURES LUMINEUSES
+========================== */
+
+.glass::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    border-radius:inherit;
+
+    pointer-events:none;
+
+    border:1px solid rgba(255,255,255,.15);
+
+}
+
+
+/* ==========================
+   PETIT EFFET DE PROFONDEUR
+========================== */
+
+.hero,
+.finalGlass,
+.endingCard{
+
+    transform-style:preserve-3d;
+
+    perspective:1000px;
+
+}
+
+
+/* ==========================
+   HOVER CARTES
+========================== */
+
+.memoryCard,
+.glass{
+
+    transition:
+
+    transform .5s ease,
+
+    box-shadow .5s ease;
+
+}
+
+
+.memoryCard:hover{
+
+    box-shadow:
+
+    0 20px 60px rgba(255,20,147,.35);
+
+}
+
+
+/* ==========================
+   LUEUR DES COEURS
+========================== */
+
+.finalHeart,
+.bigHeart{
+
+    filter:
+
+    drop-shadow(0 0 30px #ff1493)
+
+    drop-shadow(0 0 60px #a855f7);
+
+}
+
+
+/* ==========================
+   ANIMATION DOUCE DU SITE
+========================== */
+
+body{
+
+    animation:
+
+    pageAppear 2s ease;
+
+}
+
+
+@keyframes pageAppear{
+
+    from{
+
+        opacity:0;
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+
+/* ==========================
+   SÉLECTION TEXTE
+========================== */
+
+::selection{
+
+    background:#ff1493;
+
+    color:white;
+
+}
+
+
+/* ==========================
+   PETITES LUMIÈRES
+========================== */
+
+.light{
+
+    position:absolute;
+
+    width:200px;
+
+    height:200px;
+
+    border-radius:50%;
+
+    background:
+
+    radial-gradient(
+
+        circle,
+
+        rgba(255,255,255,.35),
+
+        transparent 70%
+
+    );
+
+    pointer-events:none;
+
+    animation:
+
+    lightMove 10s infinite alternate;
+
+}
+
+
+@keyframes lightMove{
+
+    from{
+
+        transform:
+
+        translate(0,0);
+
+    }
+
+
+    to{
+
+        transform:
+
+        translate(100px,80px);
+
+    }
+
+}
+
+
+/* ==========================
+   FIN DU STYLE ❤️
+========================== */
+
+/*
+
+    Projet :
+
+    Joyeux Anniversaire Myra ❤️
+
+    Créé avec amour par Zodiac 🌸
+
+    Animations :
+    - Coeurs flottants
+    - Dahlias
+    - Feux d'artifice
+    - Lettre animée
+    - Cadeau
+    - Jauge d'amour
+    - Effets GSAP
+
+*/
