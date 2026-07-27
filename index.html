@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>❤️ Joyeux Anniversaire Myra ❤️</title>
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@700&display=swap"
+          rel="stylesheet">
+
+    <!-- Style -->
+
+    <link rel="stylesheet"
+          href="style.css">
+
+    <!-- GSAP -->
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+
+</head>
+
+<body>
+
+<!-- ===========================
+     ARRIÈRE-PLAN
+============================ -->
+
+<div id="stars"></div>
+
+<div id="aurora"></div>
+
+<div id="heartContainer"></div>
+
+<div id="flowerContainer"></div>
+
+<div id="particleContainer"></div>
+
+<div id="confetti"></div>
+
+<canvas id="fireworks"></canvas>
+
+<!-- ===========================
+     MUSIQUE
+============================ -->
+
+<audio id="music" loop>
+
+    <!-- Remplace "music.mp3" par ton fichier -->
+    <source src="music.mp3" type="audio/mpeg">
+
+</audio>
+
+<!-- ===========================
+     PAGE D'ACCUEIL
+============================ -->
+
+<section id="welcome">
+
+    <div class="glass hero">
+
+        <h1 id="mainTitle">
+
+            Joyeux Anniversaire
+
+            <span>Myra ❤️</span>
+
+        </h1>
+
+        <p class="intro">
+
+            Aujourd'hui est un jour très spécial.
+
+            J'ai créé cette petite surprise
+
+            juste pour toi.
+
+        </p>
+
+        <div class="flowers">
+
+            <span>🌸</span>
+            <span>🌸</span>
+            <span>🌸</span>
+            <span>🌸</span>
+            <span>🌸</span>
+
+        </div>
+
+        <button id="startAdventure">
+
+            Commencer la surprise ❤️
+
+        </button>
+
+    </div>
+
+  </section><!-- ===========================
+     LETTRE D'AMOUR
+============================ -->
+
+<section id="letterSection" class="hidden">
+
+    <div class="glass letterContainer">
+
+        <div class="envelope" id="envelope">
+
+            💌
+
+        </div>
+
+        <div class="letter hidden" id="letter">
+
+            <h2>Pour toi, Myra ❤️</h2>
+
+            <div id="letterText">
+
+                <p>
+
+                    Joyeux anniversaire Myra.
+
+                </p>
+
+                <p>
+
+                    Je voulais créer quelque chose d'unique,
+                    rien que pour toi.
+
+                </p>
+
+                <p>
+
+                    Tu es une personne incroyable,
+                    gentille, drôle et précieuse.
+
+                </p>
+
+                <p>
+
+                    Peu importe ce que l'avenir nous réserve,
+                    je veux que tu saches que je serai toujours là
+                    quand tu auras besoin de moi.
+
+                </p>
+
+                <p>
+
+                    Tu mérites d'être heureuse,
+                    de sourire chaque jour
+                    et de réaliser tous tes rêves.
+
+                </p>
+
+                <p>
+
+                    Aujourd'hui,
+                    je te souhaite un merveilleux anniversaire
+                    rempli de bonheur,
+                    d'amour
+                    et de magnifiques souvenirs.
+
+                </p>
+
+                <p>
+
+                    Merci d'être toi.
+
+                </p>
+
+            </div>
+
+            <h3>
+
+                Avec toute mon affection,
+
+                <br><br>
+
+                ❤️ Zodiac ❤️
+
+            </h3>
+
+        </div>
+
+        <button id="openLetter">
+
+            Ouvrir la lettre 💌
+
+        </button>
+
+        <button
+            id="continueToGift"
+            class="hidden">
+
+            Continuer 🎁
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ===========================
+     SECTION CADEAU
+============================ -->
+
+<section id="giftSection" class="hidden">
+
+    <div class="glass">
+
+        <h2>
+
+            Un petit cadeau pour toi 🎁
+
+        </h2>
+
+        <p>
+
+            Clique sur le cadeau pour découvrir
+            une petite surprise.
+
+        </p>
+
+        <div id="giftBox">
+
+            🎁
+
+        </div>
+
+        <div
+            id="giftContent"
+            class="hidden">
+
+            <h2>
+
+                💝 Surprise !
+
+            </h2>
+
+            <p>
+
+                Peu importe la distance,
+                peu importe le temps,
+                tu auras toujours une place
+                dans mon cœur.
+
+            </p>
+
+        </div>
+
+        <button
+            id="continueLove"
+            class="hidden">
+
+            Continuer ❤️
+
+        </button>
+
+    </div>
+
+</section><!-- ===========================
+     JAUGE D'AMOUR
+============================ -->
+
+<section id="loveSection" class="hidden">
+
+    <div class="glass">
+
+        <h2>
+
+            À ton avis...
+
+        </h2>
+
+        <h1>
+
+            À combien de % m'aimes-tu ? ❤️
+
+        </h1>
+
+        <div class="emojiContainer">
+
+            <div id="loveEmoji">
+
+                😊
+
+            </div>
+
+        </div>
+
+        <h2 id="loveValue">
+
+            100%
+
+        </h2>
+
+        <input
+            type="range"
+            id="loveSlider"
+            min="0"
+            max="2000"
+            value="100">
+
+        <div class="loveBar">
+
+            <div id="loveProgress"></div>
+
+        </div>
+
+        <p id="loveDescription">
+
+            Déplace le curseur pour voir la réaction ❤️
+
+        </p>
+
+        <div class="loveLevels">
+
+            <span>0%</span>
+
+            <span>500%</span>
+
+            <span>1000%</span>
+
+            <span>1500%</span>
+
+            <span>2000%</span>
+
+        </div>
+
+        <button id="showResult">
+
+            Valider ❤️
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ===========================
+     RÉSULTAT
+============================ -->
+
+<section id="resultSection" class="hidden">
+
+    <div class="glass">
+
+        <h2>
+
+            Peu importe le pourcentage...
+
+        </h2>
+
+        <h1>
+
+            ❤️ Mon affection pour toi est infinie ❤️
+
+        </h1>
+
+        <p>
+
+            Cette page n'est pas faite pour mesurer
+            l'amour avec un chiffre.
+
+        </p>
+
+        <p>
+
+            Je voulais simplement te rappeler
+            que tu comptes énormément pour moi.
+
+        </p>
+
+        <p>
+
+            J'espère sincèrement que cette petite
+            surprise aura réussi à te faire sourire.
+
+        </p>
+
+        <button id="continueFinal">
+
+            Continuer ✨
+
+        </button>
+
+    </div>
+
+</section><!-- ===========================
+     GRAND FINAL
+============================ -->
+
+<section id="finalSection" class="hidden">
+
+    <div class="glass finalGlass">
+
+        <h1 id="finalTitle">
+
+            Joyeux Anniversaire Myra ❤️
+
+        </h1>
+
+        <div class="finalHeart">
+
+            💖
+
+        </div>
+
+        <p class="finalMessage">
+
+            J'espère que cette petite surprise
+            t'aura fait sourire.
+
+        </p>
+
+        <p class="finalMessage">
+
+            Tu es une personne formidable,
+            et tu mérites tout le bonheur
+            du monde.
+
+        </p>
+
+        <p class="finalMessage">
+
+            Merci d'être toi,
+            merci pour tous les moments,
+            les sourires
+            et tout ce que tu apportes.
+
+        </p>
+
+        <p class="finalMessage">
+
+            Peu importe ce qu'il arrivera,
+            je serai toujours là pour toi.
+
+        </p>
+
+        <h2 class="signature">
+
+            ❤️ Zodiac
+
+        </h2>
+
+        <button id="fireworksButton">
+
+            🎆 Lancer encore des feux d'artifice
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ===========================
+     CITATIONS
+============================ -->
+
+<section id="quoteSection" class="hidden">
+
+    <div class="glass">
+
+        <h2>
+
+            Quelques mots pour toi 🌸
+
+        </h2>
+
+        <blockquote id="romanticQuote">
+
+            L'amour ne se mesure pas,
+            il se vit.
+
+        </blockquote>
+
+        <button id="nextQuote">
+
+            ❤️ Une autre pensée
+
+        </button>
+
+        <button id="continueMemories">
+
+            Continuer ✨
+
+        </button>
+
+    </div>
+
+</section><!-- ===========================
+     GALERIE DE SOUVENIRS
+============================ -->
+
+<section id="memoriesSection" class="hidden">
+
+    <div class="glass">
+
+        <h2>
+
+            Nos souvenirs ❤️
+
+        </h2>
+
+        <p>
+
+            Quelques moments que je n'oublierai jamais.
+
+        </p>
+
+        <div class="gallery">
+
+            <div class="memoryCard">
+
+                <div class="photoPlaceholder">
+
+                    📷
+
+                </div>
+
+                <h3>Premier souvenir</h3>
+
+                <p>
+
+                    Remplace cette image
+                    par une photo de vous.
+
+                </p>
+
+            </div>
+
+            <div class="memoryCard">
+
+                <div class="photoPlaceholder">
+
+                    📷
+
+                </div>
+
+                <h3>Un moment précieux</h3>
+
+                <p>
+
+                    Ajoute ici ton plus beau souvenir.
+
+                </p>
+
+            </div>
+
+            <div class="memoryCard">
+
+                <div class="photoPlaceholder">
+
+                    📷
+
+                </div>
+
+                <h3>Un fou rire</h3>
+
+                <p>
+
+                    Une photo qui te fait sourire.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <button id="continueNames">
+
+            Continuer ❤️
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ===========================
+     MYRA ❤️ ZODIAC
+============================ -->
+
+<section id="namesSection" class="hidden">
+
+    <div class="glass">
+
+        <h2>
+
+            Deux prénoms...
+
+        </h2>
+
+        <div id="namesAnimation">
+
+            Myra ❤️ Zodiac
+
+        </div>
+
+        <p>
+
+            Il existe des personnes qui marquent
+            notre vie sans même s'en rendre compte.
+
+        </p>
+
+        <p>
+
+            Tu fais partie de ces personnes.
+
+        </p>
+
+        <div class="bigHeart">
+
+            💖
+
+        </div>
+
+        <button id="continueEnding">
+
+            Encore un dernier message 🌸
+
+        </button>
+
+    </div>
+
+</section><!-- ===========================
+     LETTRE FINALE
+============================ -->
+
+<section id="finalLetterSection" class="hidden">
+
+    <div class="glass finalLetter">
+
+        <h2>
+
+            Un dernier mot pour toi ❤️
+
+        </h2>
+
+        <div id="typingLetter" class="typingLetter">
+
+            <p>
+
+                Ma chère Myra,
+
+            </p>
+
+            <p>
+
+                Si tu lis ces lignes,
+                c'est que tu es arrivée à la fin
+                de cette petite surprise.
+
+            </p>
+
+            <p>
+
+                J'ai voulu créer quelque chose
+                qui puisse te faire sourire,
+                même quelques instants.
+
+            </p>
+
+            <p>
+
+                Tu es une personne formidable,
+                et tu mérites d'être heureuse
+                aujourd'hui,
+                demain,
+                et tous les jours qui suivront.
+
+            </p>
+
+            <p>
+
+                Merci pour tous les moments,
+                les discussions,
+                les rires
+                et les souvenirs.
+
+            </p>
+
+            <p>
+
+                Je veux simplement que tu saches
+                que tu peux toujours compter sur moi.
+
+            </p>
+
+            <p>
+
+                Peu importe où la vie nous mènera,
+                je te souhaiterai toujours
+                le meilleur.
+
+            </p>
+
+            <p>
+
+                Alors aujourd'hui,
+                profite de ton anniversaire,
+                souris,
+                fais un vœu,
+                et garde toujours confiance en toi.
+
+            </p>
+
+            <p>
+
+                Tu es une personne précieuse.
+
+            </p>
+
+            <p>
+
+                Joyeux anniversaire,
+                Myra. 🌸❤️
+
+            </p>
+
+        </div>
+
+        <div class="signatureBlock">
+
+            <h2>
+
+                Avec toute mon affection,
+
+            </h2>
+
+            <h1>
+
+                ❤️ Zodiac ❤️
+
+            </h1>
+
+        </div>
+
+        <button id="continueCredits">
+
+            Voir la fin ✨
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ===========================
+     EFFETS VISUELS
+============================ -->
+
+<div id="floatingHearts"></div>
+
+<div id="floatingFlowers"></div>
+
+<div id="floatingLights"></div><!-- ===========================
+     ÉCRAN DE FIN
+============================ -->
+
+<section id="endingSection" class="hidden">
+
+    <div class="glass endingCard">
+
+        <div class="endingIcon">
+
+            ❤️🌸❤️
+
+        </div>
+
+        <h1 id="endingTitle">
+
+            Merci d'avoir parcouru
+            cette petite surprise...
+
+        </h1>
+
+        <p class="endingText">
+
+            Chaque ligne,
+            chaque animation
+            et chaque cœur
+            ont été ajoutés
+            avec beaucoup d'affection.
+
+        </p>
+
+        <p class="endingText">
+
+            J'espère que cette page
+            t'aura donné le sourire
+            et qu'elle rendra
+            ton anniversaire
+            encore un peu plus spécial.
+
+        </p>
+
+        <p class="endingText">
+
+            Tu mérites énormément
+            de bonheur,
+            de réussite
+            et de magnifiques souvenirs.
+
+        </p>
+
+        <div class="loveSignature">
+
+            Myra ❤️ Zodiac
+
+        </div>
+
+        <button id="replayButton">
+
+            🔄 Revoir toute la surprise
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ===========================
+     DÉCORATIONS FINALES
+============================ -->
+
+<div id="giantHearts"></div>
+
+<div id="magicParticles"></div>
+
+<div id="shootingStars"></div>
+
+<div id="lightRays"></div>
+
+<div id="sparkles"></div>
+
+<footer id="footer">
+
+    <p>
+
+        Créé avec ❤️ par Zodiac
+
+    </p>
+
+    <p>
+
+        🌸 Joyeux Anniversaire Myra 🌸
+
+    </p>
+
+</footer><!-- ===========================
+     ÉLÉMENTS UTILISÉS PAR LE SCRIPT
+============================ -->
+
+<div id="romanceOverlay"></div>
+
+<div id="loveCursor"></div>
+
+<div id="transitionOverlay"></div>
+
+<!-- ===========================
+     BOUTONS MUSIQUE
+============================ -->
+
+<div class="musicControls">
+
+    <button id="musicToggle">
+
+        🎵 Musique
+
+    </button>
+
+    <input
+        type="range"
+        id="volumeSlider"
+        min="0"
+        max="100"
+        value="40">
+
+</div>
+
+<!-- ===========================
+     CHARGEMENT
+============================ -->
+
+<div id="loader">
+
+    <div class="loaderHeart">
+
+        ❤️
+
+    </div>
+
+    <p>
+
+        Préparation de la surprise...
+
+    </p>
+
+</div>
+
+<!-- ===========================
+     SCRIPTS
+============================ -->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
